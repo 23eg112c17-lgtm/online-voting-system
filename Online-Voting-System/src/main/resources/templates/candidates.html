@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Candidates</title>
+
+<style>
+
+body {
+    background-color: #e6f7ff; /* Light blue background */
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: darkblue;
+    font-size: 38px;
+}
+
+label {
+    font-size: 24px;
+    color: black;
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 12px 25px;
+    font-size: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
+
+.container {
+    background-color: white;
+    padding: 30px;
+    margin: 40px auto;
+    width: 400px;
+    border-radius: 10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Select Your Party / Candidate</h1>
+
+<div class="container">
+
+<form action="/result">
+
+<input type="radio" name="candidate" required>
+<label>BJP</label>
+
+<br><br>
+
+<input type="radio" name="candidate">
+<label>Congress</label>
+
+<br><br>
+
+<input type="radio" name="candidate">
+<label>Youth Party</label>
+
+<br><br>
+
+<input type="radio" name="candidate">
+<label>Green Party</label>
+
+<br><br>
+
+<button type="submit">
+Vote
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
